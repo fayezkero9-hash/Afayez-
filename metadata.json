@@ -1,0 +1,6 @@
+{
+  "name": "Lavender Restaurants Egypt",
+  "description": "Lavender Restaurants Egypt — Mediterranean hospitality, refined dining, and unforgettable celebrations in Zamalek and Mountain View, New Cairo since 2016.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

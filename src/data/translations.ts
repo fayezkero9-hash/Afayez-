@@ -1,0 +1,108 @@
+export const UI_COPY = {
+  nav: {
+    home: { en: 'Home', ar: 'الرئيسية' },
+    story: { en: 'Our Story', ar: 'قصتنا' },
+    branches: { en: 'Branches', ar: 'الفروع' },
+    zamalek: { en: 'Zamalek Branch', ar: 'فرع الزمالك' },
+    mountainView: { en: 'Mountain View Branch', ar: 'فرع ماونتن فيو' },
+    menu: { en: 'Menu', ar: 'القائمة' },
+    experiences: { en: 'Experiences', ar: 'تجارب لافندر' },
+    specialMoments: { en: 'Special Moments', ar: 'لحظات خاصة' },
+    gallery: { en: 'Gallery', ar: 'المعرض' },
+    reviews: { en: 'Reviews', ar: 'آراء الضيوف' },
+    reservations: { en: 'Reserve Table', ar: 'احجز طاولتك' },
+    contact: { en: 'Contact', ar: 'تواصل معنا' },
+  },
+  home: {
+    heroHeadline: {
+      en: 'Beautiful Moments. Exceptional Flavors.',
+      ar: 'لحظات ساحرة. نكهات استثنائية.',
+    },
+    heroSub: {
+      en: 'Mediterranean hospitality, refined culinary craft, and unforgettable ambiance in Cairo since 2016.',
+      ar: 'ضيافة متوسطية راقية ومذاق استثنائي وأجواء لا تُنسى في القاهرة منذ عام ٢٠١٦.',
+    },
+    exploreMenu: { en: 'Explore Menu', ar: 'استكشف القائمة' },
+    reserveYourTable: { en: 'Reserve Your Table', ar: 'احجز طاولتك' },
+    storyLabel: { en: 'Our Story', ar: 'قصتنا' },
+    storyTitle: { en: 'More Than Just a Restaurant.', ar: 'أكثر من مجرد مطعم.' },
+    storyText: {
+      en: 'Established in 2016 in Ghazala Bay, North Coast, Lavender began as a serene beach lounge and restaurant. Driven by our core values of Innovation and Quality, we expanded to Mountain View, New Cairo in 2022 and Zamalek to craft memorable experiences through food, hospitality, and atmosphere.',
+      ar: 'بدأت رحلة لافندر عام ٢٠١٦ في خليج غزالة بالساحل الشمالي كوجهة شاطئية راقية، وانطلاقاً من التزامنا بالابتكار والجودة، توسعنا إلى ماونتن فيو بالقاهرة الجديدة عام ٢٠٢٢ والزمالك لنصنع ذكريات لا تُنسى.',
+    },
+    readFullStory: { en: 'Read Our Story', ar: 'اقرأ القصة الكاملة' },
+    experienceLabel: { en: 'The Lavender Experience', ar: 'تجربة لافندر' },
+    experienceTitle: {
+      en: 'Three Pillars of Warm Hospitality',
+      ar: 'ثلاث ركائز لضيافة لا تُنسى',
+    },
+    pillars: {
+      dining: {
+        title: { en: 'Dining', ar: 'المذاق الراقي' },
+        desc: {
+          en: 'From sunrise Oriental breakfasts and fresh salads to seafood and international signature plates.',
+          ar: 'من الإفطار الصباحي والشرقي إلى أطباق المأكولات البحرية والمطبخ العالمي.',
+        },
+      },
+      atmosphere: {
+        title: { en: 'Beautiful Atmosphere', ar: 'الأجواء الساحرة' },
+        desc: {
+          en: 'Thoughtfully designed spaces blending Nile-side calm in Zamalek with sunlit greenery in New Cairo.',
+          ar: 'مساحات مصممة بعناية تجمع بين هدوء النيل في الزمالك والطبيعة الخضراء في القاهرة الجديدة.',
+        },
+      },
+      celebrations: {
+        title: { en: 'Special Celebrations', ar: 'الاحتفالات الخاصة' },
+        desc: {
+          en: 'Floral arrangements, candlelight tables, and live musical evenings curated for life’s milestones.',
+          ar: 'تنسيقات زهور، إضاءة شموع، وأمسيات موسيقية حية مصممة لمناسباتكم السعيدة.',
+        },
+      },
+    },
+    signaturesLabel: { en: 'Featured Delicacies', ar: 'أطباقنا المميزة' },
+    signaturesTitle: { en: 'Signature Dishes', ar: 'الأطباق الأشهر' },
+    signaturesNote: {
+      en: 'Verified signature selections featured by Lavender Restaurants.',
+      ar: 'مختاراتنا الأشهر المميزة من مطبخ لافندر.',
+    },
+    locationsLabel: { en: 'Our Locations', ar: 'فروعنا' },
+    locationsTitle: { en: 'Two Cairo Sanctuaries', ar: 'وجهتان في القاهرة' },
+    exploreBranch: { en: 'Explore Branch', ar: 'استكشف الفرع' },
+    directions: { en: 'Directions', ar: 'الاتجاهات' },
+    specialMomentsLabel: { en: 'Celebrate With Us', ar: 'احتفل معنا' },
+    specialMomentsTitle: {
+      en: 'Celebrate Life’s Special Moments with Lavender',
+      ar: 'احتفل بأجمل لحظات حياتك في لافندر',
+    },
+    specialMomentsDesc: {
+      en: 'Whether it is a romantic date, birthday celebration, or anniversary, we craft delicate floral arrangements, dreamy candlelight setups, and live musical evenings.',
+      ar: 'سواء كانت مناسبة رومانسية، عيد ميلاد، أو ذكرى زواج، نصمم لكم تنسيقات زهور، طاولات على أضواء الشموع، وأمسيات موسيقية حية.',
+    },
+    planCelebration: { en: 'Plan Your Celebration', ar: 'خطط لمناسبتك' },
+    galleryLabel: { en: 'Gallery Preview', ar: 'مقتطفات من المعرض' },
+    galleryTitle: { en: 'Moments Captured at Lavender', ar: 'لحظات موثقة في لافندر' },
+    viewGallery: { en: 'View Full Gallery', ar: 'عرض المعرض الكامل' },
+    reviewsLabel: { en: 'Guest Voices', ar: 'آراء ضيوفنا' },
+    reviewsTitle: { en: 'Authentic Guest Experiences', ar: 'تجارب حقيقية لضيوف لافندر' },
+    viewAllReviews: { en: 'All Verified Reviews', ar: 'جميع التقييمات' },
+    ctaTitle: { en: 'Your Table Is Waiting.', ar: 'طاولتك في انتظارك.' },
+    ctaSub: {
+      en: 'Join us in Zamalek or Mountain View, New Cairo for breakfast, dinner, or a bespoke celebration.',
+      ar: 'انضم إلينا في الزمالك أو ماونتن فيو بالقاهرة الجديدة للإفطار أو العشاء أو الاحتفال بمناسبتك الخاصة.',
+    },
+  },
+  common: {
+    verifiedBadge: { en: 'Verified', ar: 'موثق' },
+    editableBadge: { en: 'Editable Menu Slot', ar: 'قسم قابل للتحديث' },
+    priceOnSite: { en: 'Branch pricing available on-site', ar: 'السعر متاح بالفرع' },
+    egp: { en: 'EGP', ar: 'ج.م' },
+    phone: { en: 'Phone', ar: 'الهاتف' },
+    address: { en: 'Address', ar: 'العنوان' },
+    hours: { en: 'Opening Hours', ar: 'ساعات العمل' },
+    callNow: { en: 'Call Branch', ar: 'اتصل الآن' },
+    whatsapp: { en: 'WhatsApp', ar: 'واتساب' },
+    openMaps: { en: 'Google Maps', ar: 'خرائط جوجل' },
+    submit: { en: 'Submit Request', ar: 'إرسال الطلب' },
+    submitting: { en: 'Sending Request...', ar: 'جارٍ إرسال الطلب...' },
+  },
+};

@@ -1,0 +1,111 @@
+import { MenuCategory, MenuItem } from '../types';
+
+/**
+ * ALL 27 REQUESTED CATEGORIES
+ * Editable data model: populate verified branch items & EGP prices in `MENU_ITEMS` below.
+ * Never fabricate prices or ingredients—unpopulated categories cleanly display an editable menu notice.
+ */
+export const MENU_CATEGORIES: MenuCategory[] = [
+  { id: 'breakfast', name: { en: 'Breakfast', ar: 'الإفطار' }, group: 'morning', branches: ['zamalek', 'mountain-view'] },
+  { id: 'oriental-breakfast', name: { en: 'Oriental Breakfast', ar: 'الإفطار الشرقي' }, group: 'morning', branches: ['zamalek', 'mountain-view'] },
+  { id: 'eggs', name: { en: 'Eggs', ar: 'البيض' }, group: 'morning', branches: ['zamalek', 'mountain-view'] },
+  { id: 'feteer-meshaltet', name: { en: 'Feteer Meshaltet', ar: 'الفطير المشلتت' }, group: 'morning', branches: ['zamalek', 'mountain-view'] },
+  { id: 'benedicts', name: { en: 'Benedicts', ar: 'بينيديكت' }, group: 'morning', branches: ['zamalek', 'mountain-view'] },
+  { id: 'soups', name: { en: 'Soups', ar: 'الشوربة' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'salads', name: { en: 'Salads', ar: 'السلطات' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'appetizers', name: { en: 'Appetizers', ar: 'المقبلات' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'baskets', name: { en: 'Baskets', ar: 'باسكت' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'sandwiches', name: { en: 'Sandwiches', ar: 'الساندوتشات' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'pizza', name: { en: 'Pizza', ar: 'البيتزا' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'pasta', name: { en: 'Pasta', ar: 'الباستا' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'extras', name: { en: 'Extras', ar: 'إضافات' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'main-courses', name: { en: 'Main Courses', ar: 'الأطباق الرئيسية' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'seafood', name: { en: 'Seafood', ar: 'المأكولات البحرية' }, group: 'savory', branches: ['zamalek', 'mountain-view'] },
+  { id: 'desserts', name: { en: 'Desserts', ar: 'الحلويات' }, group: 'sweets', branches: ['zamalek', 'mountain-view'] },
+  { id: 'pancakes', name: { en: 'Pancakes', ar: 'البانكيك' }, group: 'sweets', branches: ['zamalek', 'mountain-view'] },
+  { id: 'cold-drinks', name: { en: 'Cold Drinks', ar: 'المشروبات الباردة' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'hot-drinks', name: { en: 'Hot Drinks', ar: 'المشروبات الساخنة' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'juices-smoothies', name: { en: 'Juices & Smoothies', ar: 'العصائر والسموذي' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'energy-water', name: { en: 'Energy Drinks & Water', ar: 'مشروبات الطاقة والمياه' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'cocktails', name: { en: 'Cocktails', ar: 'كوكتيلات' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'detox-drinks', name: { en: 'Detox Drinks', ar: 'مشروبات الديتوكس' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'milkshakes', name: { en: 'Milkshakes', ar: 'ميلك شيك' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'yogurt-blends', name: { en: 'Yogurt Blends', ar: 'مشروبات الزبادي' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+  { id: 'yogurt-bowls', name: { en: 'Yogurt Bowls', ar: 'أطباق الزبادي' }, group: 'sweets', branches: ['zamalek', 'mountain-view'] },
+  { id: 'soft-drinks', name: { en: 'Soft Drinks', ar: 'المشروبات الغازية' }, group: 'beverages', branches: ['zamalek', 'mountain-view'] },
+];
+
+export const MENU_ITEMS: MenuItem[] = [
+  {
+    id: 'sig-shrimp-curry',
+    categoryId: 'seafood',
+    name: { en: 'Shrimp With Curry', ar: 'جمبري بالكاري' },
+    priceVerified: false,
+    isSignature: true,
+    sourceNote: 'Featured Delicacy — lavender-restaurants.com',
+    imageKey: 'dishShrimpCurry',
+    branches: ['zamalek', 'mountain-view'],
+  },
+  {
+    id: 'sig-chicken-bbq-pizza',
+    categoryId: 'pizza',
+    name: { en: 'Chicken BBQ Pizza', ar: 'بيتزا دجاج باربكيو' },
+    priceVerified: false,
+    isSignature: true,
+    sourceNote: 'Featured Delicacy — lavender-restaurants.com',
+    imageKey: 'dishChickenBbqPizza',
+    branches: ['zamalek', 'mountain-view'],
+  },
+  {
+    id: 'sig-salmon-teppanyaki',
+    categoryId: 'seafood',
+    name: { en: 'Salmon Teppanyaki', ar: 'سلمون تيبانياكي' },
+    priceVerified: false,
+    isSignature: true,
+    sourceNote: 'Featured Delicacy — lavender-restaurants.com',
+    imageKey: 'dishSalmonTeppanyaki',
+    branches: ['zamalek', 'mountain-view'],
+  },
+  {
+    id: 'zam-grilled-chicken-avocado',
+    categoryId: 'sandwiches',
+    name: { en: 'Grilled Chicken & Avocado Wrap', ar: 'راب دجاج مشوي وأفوكادو' },
+    description: {
+      en: 'Grilled chicken with avocado, garlic paste and fresh sliced tomatoes.',
+      ar: 'دجاج مشوي مع أفوكادو، معجون الثوم وشرائح طماطم طازجة.',
+    },
+    priceEgp: 305,
+    priceVerified: true,
+    sourceNote: 'Zamalek Menu Listing',
+    imageKey: 'dishSandwichPlaceholder',
+    branches: ['zamalek'],
+  },
+  {
+    id: 'zam-chicken-fajita-wrap',
+    categoryId: 'sandwiches',
+    name: { en: 'Chicken Fajita Wrap', ar: 'راب فاهيتا دجاج' },
+    description: {
+      en: 'Sliced chicken cooked with sauteed onion, bell pepper and melted cheese.',
+      ar: 'شرائح دجاج مطهوة مع بصل، فلفل ألوان وجبن ذائب.',
+    },
+    priceEgp: 285,
+    priceVerified: true,
+    sourceNote: 'Zamalek Menu Listing',
+    imageKey: 'dishSandwichPlaceholder',
+    branches: ['zamalek'],
+  },
+  {
+    id: 'zam-crispy-fried-chicken',
+    categoryId: 'sandwiches',
+    name: { en: 'Crispy Fried Chicken Sandwich', ar: 'ساندوتش دجاج مقلي مقرمش' },
+    description: {
+      en: 'Crispy fried chicken, lettuce and tomato, covered with Lavender sauce.',
+      ar: 'دجاج مقلي مقرمش مع خس وطماطم مغطى بصوص لافندر.',
+    },
+    priceEgp: 295,
+    priceVerified: true,
+    sourceNote: 'Zamalek Menu Listing',
+    imageKey: 'dishSandwichPlaceholder',
+    branches: ['zamalek'],
+  },
+];

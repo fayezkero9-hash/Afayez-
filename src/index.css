@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender: #B7A2D5;
+  --color-plum: #392A46;
+  --color-cream: #F8F5EF;
+  --color-sage: #A8B5A0;
+  --color-gold: #C6A66B;
+  --shadow-editorial: 0 20px 50px -15px rgba(57, 42, 70, 0.12);
+  --shadow-card: 0 10px 30px -10px rgba(57, 42, 70, 0.08);
+}
+
+:root {
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+}
+
+html[dir='rtl'] {
+  --font-heading: 'Alexandria', 'Tajawal', sans-serif;
+  --font-body: 'Tajawal', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+}
+
+.shadow-editorial {
+  box-shadow: var(--shadow-editorial);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+/* Subtle scrollbar polish for category bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
